@@ -10,8 +10,8 @@ const { loggedInUser,setLoggedInUser,setIsCartOpen} = useContext(MyStore);
 
 
 const  logoutUser = ()=>{
-  localStorage.removeItem("loggedInUser"); // Remove from localStorage
-  setLoggedInUser(null);              // Update React state
+  localStorage.removeItem("loggedInUser"); 
+  setLoggedInUser(null);              
 }
   
   return (

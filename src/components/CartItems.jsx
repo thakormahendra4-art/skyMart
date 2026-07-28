@@ -16,7 +16,6 @@ const CartItems = () => {
   };
 
   const clearItems = () => {
-    // localStorage.removeItem("cartItems")
     setCartItems([]);
     toast.warning("Clear cart items...");
   };

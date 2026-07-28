@@ -37,7 +37,7 @@ const Login = () => {
 
     localStorage.setItem("loggedInUser", JSON.stringify(user));
 
-    // toast.success("User loggedin");
+    toast.success("User loggedin");
  
     navigate("/home");
     
