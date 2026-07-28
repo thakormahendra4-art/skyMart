@@ -1,7 +1,7 @@
 import React, { useContext, useEffect, useState } from "react";
 import axios from "axios";
 import { MyStore } from "../context/MyContext";
-import ProductsCard from "../components/Productscard";
+import ProductsCard from "../components/ProductsCard";
 import { Search, ShoppingCart, Star, ChevronDown } from "lucide-react";
 import { useNavigate } from "react-router";
 
